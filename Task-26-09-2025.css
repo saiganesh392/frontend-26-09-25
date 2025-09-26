@@ -1,0 +1,44 @@
+body,html{
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    border:2px solid;
+    width:600px;
+    height:600px;
+    display: inline-block;
+}
+.main>.container{
+    display: flex;
+    width:600px;
+    height:75px;
+}
+.main>.container>.child-1{
+    width:75px;
+    height:75px;
+    font-size: 50px;
+    text-align: center;
+    
+}
+.main>.container>.child-1:nth-child(odd){
+    background-color: lightblue;
+}
+.main>.container>.child-1:nth-child(even){
+    background-color: white;
+}
+.main>.container>.child-2{
+    width:75px;
+    height:75px;
+    font-size: 50px;
+    text-align: center;
+    
+}
+.main>.container>.child-2:nth-child(odd){
+    background-color:white;
+}
+.main>.container>.child-2:nth-child(even){
+    background-color: lightblue;
+}
